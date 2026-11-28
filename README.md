@@ -45,7 +45,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 | Aspecto | Detalle |
 | --- | --- |
-| **Publicación** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Glama (TDQS A)** + **M8ven (B)** |
+| **Publicación** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Docker GHCR (`amd64`/`arm64`)** + **Glama (TDQS A)** + **M8ven (B)** |
 | **Stack** | TypeScript strict · Node.js · Clean Architecture · `@modelcontextprotocol/sdk` + `ext-apps` · VS Code Webview/TreeView · `SecretStorage` |
 | **7 Estaciones** | Sintaxis · Tipos Estáticos · Tests + Cobertura (`>=75%`) · CVEs/Secretos/OWASP · Playwright E2E · WCAG 2.1 AA · Deuda Técnica / Sonar / Sentry / GitHub |
 | **Seguridad** | Checklist OWASP ASVS Nivel 1 / Art. 32 RGPD · Evidencia exportable `.md` y `.json` · 0 CVEs · Cero cuentas obligatorias |
