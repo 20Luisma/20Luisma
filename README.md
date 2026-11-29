@@ -4,6 +4,8 @@
   <img alt="Martín Pallante — Software y Sistemas con Agentes IA" src="assets/header-light.svg" width="100%" />
 </picture>
 
+🌐 **Idioma / Language:** **🇪🇸 Español (actual)** | [🇬🇧 English](README.en.md)
+
 **Desarrollador Full-Stack & Móvil | TypeScript · PHP · Flutter · Sistemas con Agentes IA**
 
 > En diseño y desarrollo web desde 2008, y desde 2023 enfocado en aplicaciones full-stack, apps móviles, calidad automatizada y herramientas con agentes de IA.
@@ -11,7 +13,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/EN%20WEB-DESDE%202008-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/8%20TIENDAS%20Y%20REGISTROS-EN%20PRODUCCI%C3%93N-2563eb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/8%20TIENDAS-EN%20PRODUCCI%C3%93N-2563eb?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20WORK-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/📍_ESPAÑA-Barcelona-orange?style=for-the-badge" />
 </div>
