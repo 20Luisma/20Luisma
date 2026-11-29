@@ -11,7 +11,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/EN%20WEB-DESDE%202008-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/7%20TIENDAS-EN%20PRODUCCI%C3%93N-2563eb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/8%20TIENDAS%20Y%20REGISTROS-EN%20PRODUCCI%C3%93N-2563eb?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20WORK-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/📍_ESPAÑA-Barcelona-orange?style=for-the-badge" />
 </div>
@@ -26,7 +26,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 - 🤖 Construyendo **sistemas de agentes IA con memoria persistente** — protocolos propios de desarrollo, seguridad y deploy que aplican a cualquier proyecto
 - 🔭 Explorando: arquitectura multi-agente, orquestación de LLMs y automatización end-to-end
-- 🚀 Publicaciones en producción en **7 tiendas y registros oficiales**: **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · Google Play · App Store · Amazon Alexa Skills**
+- 🚀 Publicaciones en producción en **8 tiendas y registros oficiales**: **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · skills.sh · Google Play · App Store · Amazon Alexa Skills**
 
 ## Proyectos destacados 🚀
 
@@ -45,7 +45,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 | Aspecto | Detalle |
 | --- | --- |
-| **Publicación** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Docker GHCR (`amd64`/`arm64`)** + **Glama (TDQS A)** + **M8ven (B)** |
+| **Publicación** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Docker GHCR (`amd64`/`arm64`)** + **skills.sh** + **Glama (TDQS A)** + **M8ven (B)** |
 | **Stack** | TypeScript strict · Node.js · Clean Architecture · `@modelcontextprotocol/sdk` + `ext-apps` · VS Code Webview/TreeView · `SecretStorage` |
 | **7 Estaciones** | Sintaxis · Tipos Estáticos · Tests + Cobertura (`>=75%`) · CVEs/Secretos/OWASP · Playwright E2E · WCAG 2.1 AA · Deuda Técnica / Sonar / Sentry / GitHub |
 | **Seguridad** | Checklist OWASP ASVS Nivel 1 / Art. 32 RGPD · Evidencia exportable `.md` y `.json` · 0 CVEs · Cero cuentas obligatorias |
