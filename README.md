@@ -55,6 +55,23 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 ---
 
+### 🏛️ [Pulso Inmobiliario INE — Ficha de Zona Oficial conectada al MCP del INE](https://github.com/20Luisma/pulso-ine-mcp)
+
+[![CI — Pulso Inmobiliario INE](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml)
+[![MCP](https://img.shields.io/badge/MCP-es--ine%2Fmcp-003366)](https://github.com/es-ine/mcp)
+[![Live Demo](https://img.shields.io/badge/Demo%20en%20vivo-HTTPS-166534)](https://pulso.creawebes.com)
+
+🌐 **[Probar Demo en Producción](https://pulso.creawebes.com)** · 💻 **[Ver Repositorio](https://github.com/20Luisma/pulso-ine-mcp)** — Aplicación web open-source para **inmobiliarias, tasadores e inversores en España** conectada en tiempo real al servidor **Model Context Protocol (MCP)** oficial del Instituto Nacional de Estadística ([`es-ine/mcp`](https://github.com/es-ine/mcp)). Cubre los **8.192 municipios oficiales de España** con Ficha de Zona imprimible en PDF, cuota hipotecaria orientativa (30 % renta neta hogar) y auditoría MCP verificable en INEbase.
+
+| Aspecto | Detalle |
+| --- | --- |
+| **Stack** | Node.js 20+ · TypeScript `strict` · Clean Architecture · Cliente MCP JSON-RPC 2.0 (`stdio` / `streamable-http`) · UI institucional WCAG 2.1 AA |
+| **Datos oficiales en vivo** | Renta neta persona/hogar (ADRH `30824`) · Padrón Municipal (DPOP `29005`) · IPV (`80270`) · Compraventas (ETDP `6150`) · Hipotecas (HPT `76317`) |
+| **Calidad & CI** | Vitest (`>=75%` cobertura con mock MCP stdio) · Playwright E2E · 0 CVEs · ADR-001 · GitHub Actions |
+| **Privacidad** | Cero cuentas obligatorias · Cero datos personales del usuario · Cero API keys de pago |
+
+---
+
 ### 🦸 [Marvel — Clean Architecture & Microservicios IA en PHP](https://github.com/20Luisma/marvel)
 
 [![CI — Clean Marvel Tests](https://github.com/20Luisma/marvel/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/marvel/actions/workflows/ci.yml)
