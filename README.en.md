@@ -54,6 +54,23 @@ My background in graphic design combined with technical development gives me an 
 
 ---
 
+### 🏛️ [Pulso Inmobiliario INE — Official Area Dossier powered by Spain's INE MCP Server](https://github.com/20Luisma/pulso-ine-mcp)
+
+[![CI — Pulso Inmobiliario INE](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml)
+[![MCP](https://img.shields.io/badge/MCP-es--ine%2Fmcp-003366)](https://github.com/es-ine/mcp)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-HTTPS-166534)](https://pulso.creawebes.com)
+
+🌐 **[Try Live Demo](https://pulso.creawebes.com)** · 💻 **[View Repository](https://github.com/20Luisma/pulso-ine-mcp)** — Open-source web app for **real estate agencies, appraisers, and investors in Spain** connected in real time to Spain's official National Statistics Institute **Model Context Protocol (MCP)** server ([`es-ine/mcp`](https://github.com/es-ine/mcp)). Covers **all 8,192 official Spanish municipalities** with print-ready PDF Area Dossiers, orientative mortgage affordability (30% of household income), and verifiable INEbase audit traces.
+
+| Area | Details |
+| --- | --- |
+| **Stack** | Node.js 20+ · TypeScript `strict` · Clean Architecture · JSON-RPC 2.0 MCP Client (`stdio` / `streamable-http`) · Institutional WCAG 2.1 AA UI |
+| **Live Official Data** | Net income per person/household (ADRH `30824`) · Municipal Register (DPOP `29005`) · Housing Price Index (IPV `80270`) · Sales (ETDP `6150`) · Mortgages (HPT `76317`) |
+| **Quality & CI** | Vitest (`>=75%` coverage with isolated mock stdio MCP) · Playwright E2E · 0 CVEs · ADR-001 · GitHub Actions |
+| **Privacy** | Zero mandatory accounts · Zero user personal data · Zero paid API keys |
+
+---
+
 ### 🦸 [Marvel — Clean Architecture & AI Microservices in PHP](https://github.com/20Luisma/marvel)
 
 [![CI — Clean Marvel Tests](https://github.com/20Luisma/marvel/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/marvel/actions/workflows/ci.yml)
