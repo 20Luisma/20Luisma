@@ -8,15 +8,8 @@
 
 **Desarrollador Full-Stack & Móvil | TypeScript · PHP · Flutter · Sistemas con Agentes IA**
 
-> En diseño y desarrollo web desde 2008, y desde 2023 enfocado en aplicaciones full-stack, apps móviles, calidad automatizada y herramientas con agentes de IA.
-> **Disponible para posiciones remotas full-time o proyectos de alto impacto en IA.**
-
-<div align="center">
-  <img src="https://img.shields.io/badge/EN%20WEB-DESDE%202008-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/8%20TIENDAS-EN%20PRODUCCI%C3%93N-2563eb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20WORK-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/📍_ESPAÑA-Barcelona-orange?style=for-the-badge" />
-</div>
+> En desarrollo web desde 2008 (Barcelona, España), y desde 2023 enfocado en aplicaciones full-stack, apps móviles, calidad automatizada y herramientas MCP / IA.
+> Disponible para posiciones remotas a tiempo completo en equipos de producto.
 
 ---
 
@@ -28,7 +21,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 - 🤖 Construyendo **sistemas de agentes IA con memoria persistente** — protocolos propios de desarrollo, seguridad y deploy que aplican a cualquier proyecto
 - 🔭 Explorando: arquitectura multi-agente, orquestación de LLMs y automatización end-to-end
-- 🚀 Publicaciones en producción en **8 tiendas y registros oficiales**: **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · skills.sh · Google Play · App Store · Amazon Alexa Skills**
+- 📦 Herramientas y aplicaciones publicadas en **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · skills.sh · Google Play · App Store · Amazon Alexa Skills**
 
 ## Proyectos destacados 🚀
 
@@ -36,13 +29,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 [![CI — ITV de Código](https://github.com/20Luisma/itv-calidad/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/itv-calidad/actions/workflows/ci.yml)
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Publicada%20%C2%B7%201%20clic-007ACC?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=20luisma.itv-calidad-vscode)
-[![Open VSX](https://img.shields.io/badge/Open%20VSX-Antigravity%20%C2%B7%20Cursor%20%C2%B7%20Windsurf-A60EE5)](https://open-vsx.org/extension/20luisma/itv-calidad-vscode)
 [![npm](https://img.shields.io/npm/v/itv-calidad?logo=npm&color=CB3837&label=npm)](https://www.npmjs.com/package/itv-calidad)
-[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/itv-code-gate-7-station-quality-security-audit)
-[![skills.sh](https://img.shields.io/badge/skills.sh-Agent%20Skill-000000?logo=vercel&logoColor=white)](https://www.skills.sh/20luisma/itv-calidad/itv-pre-push-gate)
-[![Glama MCP](https://img.shields.io/badge/Glama%20MCP-TDQS%20A-10B981)](https://glama.ai/mcp/servers/20Luisma/itv-calidad)
-[![M8ven Score](https://m8ven.ai/badge/mcp/20luisma-itv-calidad-ksuhsn?v=c7fd12a82c8e9dddf091f2381441116a)](https://m8ven.ai/mcp/20luisma-itv-calidad-ksuhsn?s=readme)
-[![MCP App](https://img.shields.io/badge/MCP%20Server%20%2B%20App-Stdio%20%2F%20ext--apps-7C3AED)](https://github.com/20Luisma/itv-calidad)
 
 🧩 **[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=20luisma.itv-calidad-vscode)** · 🟣 **[Open VSX](https://open-vsx.org/extension/20luisma/itv-calidad-vscode)** · 📦 **[npm (`npx itv-calidad`)](https://www.npmjs.com/package/itv-calidad)** · 💻 **[Ver Repositorio](https://github.com/20Luisma/itv-calidad)** — Herramienta **100% local y de solo lectura** en TypeScript (**Extensión oficial de barra lateral en VS Code Marketplace + Servidor MCP & MCP App embebida + Dashboard Web SSE + CLI**) que inspecciona cualquier repositorio (Node/TS, PHP, Python, .NET/C#, Go y Flutter/Dart) antes de `git push` pasando por 7 estaciones reales de calidad y seguridad.
 
@@ -58,7 +45,6 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 ### 🏛️ [Pulso Inmobiliario INE — Ficha de Zona Oficial conectada al MCP del INE](https://github.com/20Luisma/pulso-ine-mcp)
 
 [![CI — Pulso Inmobiliario INE](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml)
-[![MCP](https://img.shields.io/badge/MCP-es--ine%2Fmcp-003366)](https://github.com/es-ine/mcp)
 [![Live Demo](https://img.shields.io/badge/Demo%20en%20vivo-HTTPS-166534)](https://pulso.creawebes.com)
 
 🌐 **[Probar Demo en Producción](https://pulso.creawebes.com)** · 💻 **[Ver Repositorio](https://github.com/20Luisma/pulso-ine-mcp)** — Aplicación web open-source para **inmobiliarias, tasadores e inversores en España** conectada en tiempo real al servidor **Model Context Protocol (MCP)** oficial del Instituto Nacional de Estadística ([`es-ine/mcp`](https://github.com/es-ine/mcp)). Cubre los **8.192 municipios oficiales de España** con Ficha de Zona imprimible en PDF, cuota hipotecaria orientativa (30 % renta neta hogar) y auditoría MCP verificable en INEbase.
@@ -76,7 +62,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 
 [![CI — Clean Marvel Tests](https://github.com/20Luisma/marvel/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/marvel/actions/workflows/ci.yml)
 
-[Ver Repositorio](https://github.com/20Luisma/marvel) — Aplicación PHP 8.4 construida como demostración de buenas prácticas y arquitectura profesional de grado empresarial.
+[Ver Repositorio](https://github.com/20Luisma/marvel) — Aplicación PHP 8.4 construida con arquitectura modular (Clean Architecture + DDD), pruebas automatizadas y flujo CI/CD completo.
 
 | Aspecto | Detalle |
 | --- | --- |
