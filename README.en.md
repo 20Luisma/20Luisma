@@ -8,15 +8,8 @@
 
 **Full-Stack & Mobile Developer | TypeScript · PHP · Flutter · AI Agent Systems**
 
-> Working in web design & development since 2008, and focused since 2023 on full-stack applications, mobile apps, automated quality gates, and AI agent tooling.
-> **Open to full-time remote roles on a product team or high-impact AI & code quality projects.**
-
-<div align="center">
-  <img src="https://img.shields.io/badge/IN%20WEB-SINCE%202008-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/8%20STORES-IN%20PRODUCTION-2563eb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20WORK-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/📍_SPAIN-Barcelona-orange?style=for-the-badge" />
-</div>
+> Working in web development since 2008 (Barcelona, Spain), and focused since 2023 on full-stack applications, mobile apps, automated quality gates, and MCP / AI tooling.
+> Open to full-time remote roles on a product team.
 
 ---
 
@@ -28,7 +21,7 @@ My background in graphic design combined with technical development gives me an 
 
 - 🤖 Building **AI agent workflows with persistent memory** and deterministic quality/security gates before `git push`
 - 🔭 Exploring: multi-agent orchestration, MCP / MCP Apps, and end-to-end DevSecOps automation
-- 🚀 Products shipped to production across **8 official stores & registries**: **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · skills.sh · Google Play · App Store · Amazon Alexa Skills**
+- 📦 Tools and apps published across **VS Code Marketplace · Open VSX · npm · GitHub Marketplace · skills.sh · Google Play · App Store · Amazon Alexa Skills**
 
 ## Featured Projects 🚀
 
@@ -36,12 +29,7 @@ My background in graphic design combined with technical development gives me an 
 
 [![CI — ITV de Código](https://github.com/20Luisma/itv-calidad/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/itv-calidad/actions/workflows/ci.yml)
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Live%20%C2%B7%201%20click-007ACC?logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=20luisma.itv-calidad-vscode)
-[![Open VSX](https://img.shields.io/badge/Open%20VSX-Antigravity%20%C2%B7%20Cursor%20%C2%B7%20Windsurf-A60EE5)](https://open-vsx.org/extension/20luisma/itv-calidad-vscode)
 [![npm](https://img.shields.io/npm/v/itv-calidad?logo=npm&color=CB3837&label=npm)](https://www.npmjs.com/package/itv-calidad)
-[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/itv-code-gate-7-station-quality-security-audit)
-[![skills.sh](https://img.shields.io/badge/skills.sh-Agent%20Skill-000000?logo=vercel&logoColor=white)](https://www.skills.sh/20luisma/itv-calidad/itv-pre-push-gate)
-[![Glama MCP](https://img.shields.io/badge/Glama%20MCP-TDQS%20A-10B981)](https://glama.ai/mcp/servers/20Luisma/itv-calidad)
-[![M8ven Score](https://m8ven.ai/badge/mcp/20luisma-itv-calidad-ksuhsn?v=c7fd12a82c8e9dddf091f2381441116a)](https://m8ven.ai/mcp/20luisma-itv-calidad-ksuhsn?s=readme)
 
 🧩 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=20luisma.itv-calidad-vscode) · 🟣 [Open VSX](https://open-vsx.org/extension/20luisma/itv-calidad-vscode) · 📦 [npm (`npx itv-calidad`)](https://www.npmjs.com/package/itv-calidad) · 💻 [View Repository](https://github.com/20Luisma/itv-calidad) — **100% local, read-only, zero-account** quality and security gate in TypeScript (**VS Code / Open VSX Sidebar Extension + MCP Server & Embedded MCP App + GitHub Action + Multi-Arch Docker GHCR + Agent Skill + CLI**) auditing repositories (**Node/TS, PHP, Python, .NET/C#, Go, Flutter/Dart**) across 7 real stations before `git push`.
 
@@ -57,7 +45,6 @@ My background in graphic design combined with technical development gives me an 
 ### 🏛️ [Pulso Inmobiliario INE — Official Area Dossier powered by Spain's INE MCP Server](https://github.com/20Luisma/pulso-ine-mcp)
 
 [![CI — Pulso Inmobiliario INE](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/20Luisma/pulso-ine-mcp/actions/workflows/ci.yml)
-[![MCP](https://img.shields.io/badge/MCP-es--ine%2Fmcp-003366)](https://github.com/es-ine/mcp)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-HTTPS-166534)](https://pulso.creawebes.com)
 
 🌐 **[Try Live Demo](https://pulso.creawebes.com)** · 💻 **[View Repository](https://github.com/20Luisma/pulso-ine-mcp)** — Open-source web app for **real estate agencies, appraisers, and investors in Spain** connected in real time to Spain's official National Statistics Institute **Model Context Protocol (MCP)** server ([`es-ine/mcp`](https://github.com/es-ine/mcp)). Covers **all 8,192 official Spanish municipalities** with print-ready PDF Area Dossiers, orientative mortgage affordability (30% of household income), and verifiable INEbase audit traces.
