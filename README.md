@@ -51,7 +51,7 @@ Combino mi formación en diseño gráfico con el desarrollo técnico, lo que me 
 | **Publicación** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Docker GHCR (`amd64`/`arm64`)** + **skills.sh** + **Glama (TDQS A)** + **M8ven (B)** |
 | **Stack** | TypeScript strict · Node.js · Clean Architecture · `@modelcontextprotocol/sdk` + `ext-apps` · VS Code Webview/TreeView · `SecretStorage` |
 | **7 Estaciones** | Sintaxis · Tipos Estáticos · Tests + Cobertura (`>=75%`) · CVEs/Secretos/OWASP · Playwright E2E · WCAG 2.1 AA · Deuda Técnica / Sonar / Sentry / GitHub |
-| **Seguridad** | Checklist OWASP ASVS Nivel 1 / Art. 32 RGPD · Evidencia exportable `.md` y `.json` · 0 CVEs · Cero cuentas obligatorias |
+| **Seguridad** | Checklist OWASP ASVS Nivel 1 / Art. 32 RGPD · **Perfil opt-in Compliance UE (`--compliance eu`: RGPD · EU AI Act · LSSI-CE · EAA)** · Evidencia `.md`, `.json` y **SARIF 2.1.0** · `itv.config.json` · 0 CVEs |
 
 ---
 
