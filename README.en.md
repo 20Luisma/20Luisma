@@ -50,7 +50,7 @@ My background in graphic design combined with technical development gives me an 
 | **Distribution** | **VS Code Marketplace** + **Open VSX** + **npm** (`npx -y itv-calidad`) + **GitHub Marketplace Action** + **Docker GHCR (`amd64`/`arm64`)** + **skills.sh** + **Glama (TDQS A)** + **M8ven (B)** |
 | **Stack** | TypeScript strict · Node.js · Clean Architecture · `@modelcontextprotocol/sdk` + `ext-apps` · VS Code Webview/TreeView · `SecretStorage` · SARIF 2.1.0 |
 | **7 Stations** | Syntax · Static Types · Tests + Coverage (`>=75%`) · CVEs/Secrets/OWASP · E2E (Playwright / Flutter `integration_test`) · Accessibility (WCAG 2.1 AA + Flutter `lib/`) · Code Health / Sonar / Sentry / GitHub |
-| **Security** | OWASP ASVS L1 / GDPR Art. 32 Checklist · Exportable `.md`, `.json` & **SARIF 2.1.0** · `itv.config.json` · 0 CVEs · Zero mandatory accounts |
+| **Security** | OWASP ASVS L1 / GDPR Art. 32 Checklist · **Opt-in EU Compliance (`--compliance eu`: GDPR · EU AI Act · LSSI-CE · EAA)** · Exportable `.md`, `.json` & **SARIF 2.1.0** · `itv.config.json` · 0 CVEs |
 
 ---
 
